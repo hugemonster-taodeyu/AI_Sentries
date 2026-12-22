@@ -1,0 +1,362 @@
+/* Narrow desktop previews and side panels use a stacked reading order. */
+@media (max-width: 1100px) {
+  :root {
+    font-size: 0.73px;
+  }
+  #app {
+    min-width: 0;
+    min-height: 100dvh;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    .top {
+      padding: 12rem 18rem;
+      gap: 12rem;
+    }
+    .brand {
+      font-size: 22rem;
+      margin-left: 0;
+    }
+    .brand small {
+      font-size: 12rem;
+      letter-spacing: 1.4rem;
+    }
+    .sidebar {
+      padding: 8rem 12rem;
+      flex-direction: row;
+      border-bottom: 1px solid var(--line);
+      overflow-x: auto;
+      gap: 6rem;
+    }
+    .sidebar a {
+      height: 68rem;
+      gap: 2rem;
+      min-width: 88rem;
+      font-size: 17rem;
+      border-radius: 10rem;
+    }
+    .sidebar svg {
+      width: 22rem;
+      height: 22rem;
+    }
+    .sidebar a:before {
+      display: none;
+    }
+    .hint {
+      margin: auto 0 auto 12rem;
+    }
+    main {
+      padding: 18rem;
+      gap: 16rem;
+    }
+    .heading,
+    .filters {
+      height: auto;
+      flex-wrap: wrap;
+    }
+    .heading .push {
+      flex: 1;
+    }
+    .filters .field,
+    .filters select,
+    .filters > input {
+      flex: 1 1 200rem;
+    }
+    .filters .search {
+      flex-basis: 290rem;
+    }
+    .list-layout,
+    .dashboard,
+    .config {
+      display: flex;
+      flex-direction: column;
+      gap: 16rem;
+    }
+    .list-layout .panel {
+      overflow: visible;
+    }
+    .cards {
+      gap: 10rem;
+    }
+    .stat {
+      padding: 18rem;
+    }
+    .device {
+      padding: 18rem 0;
+    }
+    .summary {
+      padding: 22rem 0;
+      gap: 18rem;
+    }
+    .steps,
+    .stepbar {
+      overflow-x: auto;
+    }
+    .stepbar .step {
+      min-width: 108rem;
+    }
+    .latest .empty,
+    .timeline {
+      padding-block: 18rem;
+    }
+    .latest table {
+      margin-top: 16rem;
+    }
+    .guide .row,
+    .actions,
+    .foot {
+      margin-top: 22rem;
+    }
+    .config aside {
+      display: flex;
+      gap: 8rem;
+      flex-wrap: wrap;
+      padding: 12rem;
+    }
+    .config aside button {
+      width: auto;
+      margin: 0;
+      padding: 0 13rem;
+      height: 46rem;
+    }
+    .config aside .section,
+    .config aside .push {
+      display: none;
+    }
+    .config form {
+      overflow: visible;
+    }
+    .setting {
+      padding: 16rem 0;
+    }
+    .illustration {
+      min-height: 195rem;
+    }
+    .monitor .pair,
+    .replays {
+      min-height: 340rem;
+    }
+    .media {
+      min-height: 205rem;
+    }
+    .caption {
+      font-size: 14rem;
+    }
+    .items > div {
+      font-size: 16rem;
+    }
+    .speech,
+    .checks,
+    .timeline {
+      height: auto;
+    }
+    .checks {
+      gap: 16rem;
+    }
+    .checks .row {
+      margin: 0;
+    }
+    .controls .row {
+      gap: 12rem;
+    }
+    .log {
+      flex: none;
+    }
+  }
+}
+@media (max-width: 810px) {
+  #app {
+    .top .online,
+    .top .date,
+    .brand small,
+    .hint,
+    .progress {
+      display: none;
+    }
+    .top .voice {
+      font-size: 0;
+      gap: 6rem;
+      padding: 0 8rem;
+      height: 42rem;
+    }
+    .top .voice svg {
+      display: none;
+    }
+    .sidebar a {
+      min-width: 76rem;
+      font-size: 16rem;
+    }
+    .cards {
+      grid-template-columns: repeat(6, 1fr);
+    }
+    .stat {
+      grid-column: span 2;
+    }
+    .stat:nth-child(n + 4) {
+      grid-column: span 3;
+    }
+    .stat b {
+      font-size: 34rem;
+    }
+    .stat .row {
+      font-size: 17rem;
+      gap: 3rem;
+    }
+    .panel {
+      padding: 18rem;
+    }
+    .summary {
+      flex-wrap: wrap;
+    }
+    .summary .ring {
+      width: 152rem;
+      height: 152rem;
+    }
+    .summary .primary {
+      height: 48rem;
+      width: 100%;
+    }
+    .summary h2 {
+      font-size: 26rem;
+    }
+    .pair,
+    .replays,
+    .columns {
+      grid-template-columns: 1fr;
+    }
+    .video {
+      min-height: 295rem;
+    }
+    .caption {
+      font-size: 16rem;
+    }
+    .heading {
+      gap: 8rem;
+    }
+    .heading h1 {
+      font-size: 28rem;
+    }
+    .heading small {
+      display: none;
+    }
+    .heading .btn,
+    .heading button {
+      padding: 0 12rem;
+      font-size: 16rem;
+    }
+    .items {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .speech .icon {
+      display: none;
+    }
+    .speech {
+      gap: 12rem;
+    }
+    .speech h2 {
+      font-size: 21rem;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16rem;
+    }
+    .controls > b {
+      width: 100%;
+    }
+    .config .setting {
+      flex-wrap: wrap;
+      font-size: 18rem;
+    }
+    .config .num {
+      width: 96rem;
+    }
+    .config form > h2 small {
+      display: none;
+    }
+    .latest {
+      overflow: auto;
+    }
+    .latest table {
+      min-width: 740rem;
+    }
+    .brand {
+      font-size: 19rem;
+    }
+    .logo {
+      height: 45rem;
+      width: 45rem;
+    }
+  }
+}
+@media (max-width: 470px) {
+  #app {
+    .stat svg,
+    .video .tag,
+    .heading .badge,
+    .ring,
+    .summary .ring {
+      display: none;
+    }
+    .heading .push {
+      min-width: 10%;
+    }
+    .heading .btn,
+    .heading button {
+      padding: 0 8rem;
+      height: 42rem;
+    }
+    .video .label {
+      font-size: 16rem;
+      padding: 4rem;
+    }
+    .video .row {
+      gap: 5rem;
+    }
+    .caption {
+      font-size: 14rem;
+    }
+    .region {
+      left: 5%;
+      width: 90%;
+    }
+    .mark {
+      font-size: 16rem;
+    }
+    .capture {
+      flex-wrap: wrap;
+    }
+    .dialog-form .inputs {
+      grid-template-columns: 1fr;
+    }
+    .actions {
+      flex-wrap: wrap;
+    }
+    .timeline .scale {
+      font-size: 12rem;
+    }
+    .device b {
+      font-size: 16rem;
+    }
+    .device small {
+      font-size: 14rem;
+    }
+    .device em {
+      display: none;
+    }
+    .speech {
+      flex-wrap: wrap;
+    }
+    .checks h2 {
+      flex-wrap: wrap;
+    }
+    .log {
+      font-size: 16rem;
+      gap: 8rem;
+    }
+    .panel {
+      padding: 14rem;
+    }
+  }
+}

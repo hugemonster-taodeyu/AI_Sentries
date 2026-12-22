@@ -1,0 +1,31 @@
+# Loopback only. The launcher injects ephemeral passwords and ports.
+logLevel: warn
+logStructured: true
+writeQueueSize: 2048
+api: true
+apiAddress: 127.0.0.1:19997
+rtsp: true
+rtspAddress: 127.0.0.1:18554
+rtspTransports: [tcp]
+rtmp: false
+hls: false
+srt: false
+moq: false
+webrtc: true
+webrtcAddress: 127.0.0.1:18889
+webrtcLocalUDPAddress: 127.0.0.1:18189
+webrtcIPsFromInterfaces: false
+webrtcAdditionalHosts: [127.0.0.1]
+authInternalUsers:
+  - user: controller
+    ips: [127.0.0.1]
+    permissions:
+      - action: api
+      - action: read
+  - user: relay
+    ips: [127.0.0.1]
+    permissions:
+      - action: read
+      - action: publish
+        path: ~^compat-
+paths: {}
